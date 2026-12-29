@@ -29,3 +29,8 @@ The lunar surface comes from the [NASA CGI Moon Kit](https://svs.gsfc.nasa.gov/4
 Neither wallpaper adds an app drawer icon. Both require OpenGL ES 2.0 and work offline.
 
 Each release includes a source ZIP with build instructions. Choose the archive named after the wallpaper if you want to build it yourself.
+
+## Contributors
+
+- **[Verysemporna](https://github.com/verysemporna)** — Conceived both wallpapers, directed their visual design, and tested them on Android.
+- **ChatGPT (OpenAI)** — Wrote the Android live wallpaper code and the shaders that animate both scenes.
