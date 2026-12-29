@@ -1,17 +1,31 @@
 # Live Vibed Wallpapers
 
-A collection of Android live wallpapers I vibecoded.
+Two live wallpapers for Android. Both draw every frame on your device, follow the screen as it rotates, and pause when hidden.
 
 ## Silver Sparkle
 
-<img src="./SilverSparkle.png" width="220" alt="Silver Sparkle wallpaper preview">
+![Silver strands crossing a graphite background](SilverSparkle.png)
 
-Absolutely nothing inspired by a Japanese company's 7th generation gaming console - Nooooo-sir-ee!
+Four folds of silver weave through a field of fine, drifting sparks. Turn your phone sideways and the folds stretch into a long wave across the screen.
 
-`wallpaper.silversparkle`
+**Android 5.0+** · `wallpaper.silversparkle`
 
-Android 5.0+ · OpenGL ES 2.0
+## Red Penumbra
 
-[Download APK](https://github.com/verysemporna/Live-Vibed-Wallpapers/releases/download/silversparkle-v1/SilverSparkle-v1-build1.apk) · [Source and build instructions](https://github.com/verysemporna/Live-Vibed-Wallpapers/releases/download/silversparkle-v1/SilverSparkle-v1-build1-source.zip) · [All releases](https://github.com/verysemporna/Live-Vibed-Wallpapers/releases)
+![A red moon rising over a meadow of windblown grass](RedPenumbra.png)
 
-No launcher shortcut, use another app to apply, like Livewaller!
+Clouds pass across a glowing moon, dimming the grass below. Mist settles between the hills while metallic flakes catch the light above the trees.
+
+**Android 6.0+** · `wallpaper.redpenumbra`
+
+The lunar surface comes from the [NASA CGI Moon Kit](https://svs.gsfc.nasa.gov/4720/), courtesy of NASA, Goddard Space Flight Center and Arizona State University.
+
+## Set a wallpaper
+
+1. Open [Releases](https://github.com/verysemporna/Live-Vibed-Wallpapers/releases) and choose a wallpaper.
+2. Install its APK from **Assets**.
+3. Open your Android live wallpaper picker or Livewaller, select the wallpaper and tap **Set wallpaper**.
+
+Neither wallpaper adds an app drawer icon. Both require OpenGL ES 2.0 and work offline.
+
+Each release includes a source ZIP with build instructions. Choose the archive named after the wallpaper if you want to build it yourself.
